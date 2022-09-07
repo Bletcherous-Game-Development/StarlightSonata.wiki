@@ -1,5 +1,5 @@
 # Welcome to the Starlight Sonata wiki!
-## So far its just a folder of scriptz in a virtually empty Unity project and the novel(ization). More to come soon, whenever K1udg3 _gits_ to it... but if **you** are into **cyberpunk/space opera** mash-ups, hit up the Dev(z), maybe there'll be some collaboration(z). "Maybe we'll see Chewbacca... I'd Like that." 
+So far its just a folder of scriptz in a virtually empty Unity project and the novel(ization). More to come soon, whenever K1udg3 _gits_ to it... but if **you** are into **cyberpunk/space opera** mash-ups, hit up the Dev(z), maybe there'll be some collaboration(z). "Maybe we'll see Chewbacca... I'd Like that." 
 
 ***
 
