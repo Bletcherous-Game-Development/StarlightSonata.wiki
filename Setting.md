@@ -1,6 +1,6 @@
 Welcome to the Starlight Sonata wiki!
 
-# >_ Setting Background Overview
+# >_ Background Overview
 ## Timeline
 ### 2018 CE
 The toxic politics of Earth’s governments leads to a decline in their powers, the void is filled by opportunistic entrepreneurs. Research in advanced technologies is funded by private industry.
