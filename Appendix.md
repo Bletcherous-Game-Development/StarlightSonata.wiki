@@ -1,0 +1,24 @@
+# Homo Sapiens Astrii, People of the Stars®
+## A Guide to the Modern Masses of Metahumanity™
+### Posted by Korbys
+### Subscribers receive 69% off their first grid security consultation
+### >Click HERE for a free exploit scan!!!<
+
+***
+
+By the late 22nd century humans had colonized several systems adjacent to Sol. Most of the universe is an unlivable vacuum, the places where life can exist are mostly uncomfortable. Adaptability and the burning desire to explore were the traits that enabled humans to travel the stars. Advancements in genetics led to the full understanding of DNA, understanding led to mastery. The human genome could be edited as easily as computer code if the need was great enough... or the price was right.
+
+***
+
+### Baseline
+Your basic Terra-adapted unmodified human. The common variety found in most systems. For comfort and convenience, planetary adaptation is recommended for extended stays on exoplanets with minute divergences from the Terran standard. Such minor tweaks to the genome only allow for local atmospheric composition and gravity variances, otherwise compensated for with respirators and exercise. For extreme adaptations see below.
+### HighGrav
+Genetically adapted to thrive on exoplanets with higher than Terran gravity and denser atmospheres. Muscle and bone density, cardio vascular and gastrointestinal systems, and pretty much everything else has to be more robust to function. The genetic modifications are permanent and are passed to offspring resulting from natural reproduction. Generally shorter, much stockier, and heavily featured compared to baselines. Thick brow ridges, over developed muscles, and hirsuteness are typical features. Commonly found in the Trappist and Sirius systems.
+### LowGrav
+Genetically adapted to life in null or very little gravity. Perfectly suited to 3d movement and excellent spacial awareness. Designed to resist muscle atrophy, brittle bones, and irregular fluid distribution without reliance on constant gravity. The genetic modifications are permanent and are passed to offspring resulting from natural reproduction. Generally taller, much slimmer, and delicately featured compared to baselines. Large eyes, elongated skulls and limbs, and hairlessness are typical features. Commonly found on most space vessels, small moons, and space stations.
+### Bespoke
+Designer lines of custom humans, created fully mature in bio-production facilities. Bigger, faster, stronger, tougher than baselines. Or aesthetically sculpted features. Or a perfect replica. Most templates are taller with denser musculature and skeletal systems compared to baselines. Proprietary lines are not designed for reproduction as the genetic information is intellectual property of the manufacturer. In addition to custom physical features, custom memories and behavior reinforcements are available. Popular lines include loyalty-reinforced super soldiers for corporate militaries and compliance-reinforced pleasure models for commercial or personal applications. Available in mass-produced batches at reduced rates.
+### Vatgrown
+The bleeding edge of biological transhumanism. The basic principals of bespokes taken to the extreme. Literally grown in nutrient vats from heavily edited genetic templates. Averaging three meters in height and breaking mass-meters not designed for cargo-haulers. Proprietary lines are not designed for reproduction as the genetic information is intellectual property of the manufacturer. Virtually found only in corporate militaries, preferred customers' private security, or select labor intensive work sites. Commonly used as bodyguards or elite special forces units. Perfect for heavy lifting in zones where high electromagnetic interference prevents drone deployment. Dermal growths and oversized canines are common, unexpected, genetic expressions that may result in prices exceeding preexisting quotes.
+### GridGhost or 9r!d9h057
+A truly sentient digital consciousness light years past the 21st century's idea of AI. A virtual map of the human neurological network not an omnipresent tech-god. For the preferred customer seeking to get as close to immortality as technologically possible. Or a fully blank mind able to develop its own personality. Or the occasional result of flatlining while fully immersed in the grid. GridGhosts can inhabit devices from grid-connected auxiliary partitions to realistic anthroform drones to autopilot-enabled vehicles. They possess the innate ability to manipulate grid-connected devices in a manner similar to a security professional using a grid deck. Hacking skills vary by individual, from noob to h4x0r. *Warning*: Memory editing, control of arcologies or weapons systems, and sensory isolation is strongly discouraged and may lead to instability. This author is not responsible for any actions that result in property damage or loss of life initiated by the a fore mentioned usage(s).
